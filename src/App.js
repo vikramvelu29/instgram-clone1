@@ -1,25 +1,17 @@
-import logo from './logo.svg';
-import './App.css';
+import Content from "./Content"
+import Sidebar from "./Sidebar"
+import Suggestion from "./Suggestion"
+
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
+   <div className="d-flex vh-100 ">
+    <div className="w-20"><Sidebar></Sidebar></div>
+    <div className="w-50"><Content></Content></div>
+    <div className="w-30"><Suggestion></Suggestion></div>
+
+   </div>
+  )
 }
 
-export default App;
+export default App
